@@ -1,0 +1,41 @@
+Validation Report
+Conforms: False
+Results (4):
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:datatype xsd:dateTime ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path dct:created ; sh:pattern Literal("(Z|[+-][0-9]{2}:[0-9]{2})$") ]
+	Focus Node: <https://example.org/adc-template/card>
+	Result Path: dct:created
+	Message: Less than 1 values on <https://example.org/adc-template/card>->dct:created
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:datatype xsd:string ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path dcat:version ; sh:pattern Literal("\S") ]
+	Focus Node: <https://example.org/adc-template/card>
+	Result Path: dcat:version
+	Message: Less than 1 values on <https://example.org/adc-template/card>->dcat:version
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:nodeKind sh:IRI ; sh:path dct:creator ]
+	Focus Node: <https://example.org/adc-template/card>
+	Result Path: dct:creator
+	Message: Less than 1 values on <https://example.org/adc-template/card>->dct:creator
+Constraint Violation in NodeConstraintComponent (http://www.w3.org/ns/shacl#NodeConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:maxCount Literal("1", datatype=xsd:integer) ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:node adc:DatasetShape ; sh:path adc:dataset ]
+	Focus Node: <https://example.org/adc-template/card>
+	Value Node: <https://example.org/adc-template/dataset>
+	Result Path: adc:dataset
+	Message: Value does not conform to Shape adc:DatasetShape. See details for more information.
+	Details:
+		Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+			Severity: sh:Violation
+			Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:node adc:TextShape ; sh:path dct:title ]
+			Focus Node: <https://example.org/adc-template/dataset>
+			Result Path: dct:title
+			Message: Less than 1 values on <https://example.org/adc-template/dataset>->dct:title
+		Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+			Severity: sh:Violation
+			Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:node adc:TextShape ; sh:path dct:description ]
+			Focus Node: <https://example.org/adc-template/dataset>
+			Result Path: dct:description
+			Message: Less than 1 values on <https://example.org/adc-template/dataset>->dct:description

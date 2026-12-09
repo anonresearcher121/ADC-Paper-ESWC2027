@@ -1,0 +1,10 @@
+Validation Report
+Conforms: False
+Results (1):
+Constraint Violation in PatternConstraintComponent (http://www.w3.org/ns/shacl#PatternConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:datatype xsd:string ; sh:path sc:sha256 ; sh:pattern Literal("^[0-9a-fA-F]{64}$") ]
+	Focus Node: <https://example.org/adc-demo/2026-11-26/iris/file>
+	Value Node: Literal("bad")
+	Result Path: sc:sha256
+	Message: Value does not match pattern '^[0-9a-fA-F]{64}$'

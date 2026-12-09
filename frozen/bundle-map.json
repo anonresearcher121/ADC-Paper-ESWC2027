@@ -1,0 +1,4 @@
+{
+  "https://example.org/adc-demo/bundle/iris.csv": "iris.csv",
+  "https://example.org/adc-demo/bundle/iris-checksum.vc.jwt": "iris-checksum.vc.jwt"
+}

@@ -1,0 +1,156 @@
+{
+  "@context": {
+    "@language": null,
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "annotation": "cr:annotation",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "containedIn": "cr:containedIn",
+    "equivalentProperty": "cr:equivalentProperty",
+    "excludes": "cr:excludes",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "readLines": "cr:readLines",
+    "sdVersion": "cr:sdVersion",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "unArchive": "cr:unArchive",
+    "value": "cr:value",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "conformsTo": "dct:conformsTo",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "repeated": "cr:repeated",
+    "path": "cr:path"
+  },
+  "@id": "https://example.org/adc-wp2/2026-11-26/digits/dataset",
+  "@type": "sc:Dataset",
+  "recordSet": [
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/records",
+      "@type": "cr:RecordSet",
+      "field": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/filename",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "fileProperty": "filename"
+            },
+            "fileSet": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset"
+            }
+          },
+          "name": "filename"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/image",
+          "@type": "cr:Field",
+          "dataType": "sc:ImageObject",
+          "source": {
+            "extract": {
+              "fileProperty": "content"
+            },
+            "fileSet": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset"
+            }
+          },
+          "name": "image"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/label",
+          "@type": "cr:Field",
+          "dataType": [
+            "cr:Label",
+            "sc:Text"
+          ],
+          "source": {
+            "extract": {
+              "fileProperty": "filename"
+            },
+            "fileSet": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset"
+            },
+            "transform": {
+              "regex": "^digit_([0-9])_[0-9]{4}\\.png$"
+            }
+          },
+          "name": "label"
+        }
+      ],
+      "key": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/filename"
+      },
+      "description": "One record per PNG; digit class extracted from filename.",
+      "name": "digits"
+    }
+  ],
+  "creator": {
+    "@id": "https://example.org/adc-wp2/2026-11-26/exporter",
+    "@type": "sc:Organization",
+    "name": "ADC research demonstration (local export; not original dataset creator)"
+  },
+  "datePublished": "2026-11-26",
+  "description": "Local PNG export of 1,797 processed 8×8 digit-count matrices from scikit-learn 1.8.0, with original class encoded in filename. Not the full UCI dataset or raw scans.",
+  "distribution": [
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/file/digits.zip",
+      "@type": "cr:FileObject",
+      "contentSize": "389858 B",
+      "contentUrl": "https://example.org/adc-wp2/2026-11-26/bundle/digits.zip",
+      "encodingFormat": "application/zip",
+      "name": "digits.zip",
+      "sha256": "ce30db0c17741bc3b5739c9c034bc122a79b2a8846fc3e4f0a9f5d1208068c98"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset",
+      "@type": "cr:FileSet",
+      "containedIn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/file/digits.zip"
+      },
+      "includes": "*.png",
+      "encodingFormat": "image/png",
+      "name": "Digit PNG files"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "name": "Optical Recognition of Handwritten Digits — PNG derivative",
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+  "version": "1",
+  "conformsTo": "http://mlcommons.org/croissant/1.1"
+}

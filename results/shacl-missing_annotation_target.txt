@@ -1,0 +1,23 @@
+Validation Report
+Conforms: False
+Results (2):
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:nodeKind sh:BlankNodeOrIRI ; sh:path oa:hasTarget ]
+	Focus Node: <https://example.org/adc-demo/2026-11-26/iris/assessment/purpose>
+	Result Path: oa:hasTarget
+	Message: Less than 1 values on <https://example.org/adc-demo/2026-11-26/iris/assessment/purpose>->oa:hasTarget
+Constraint Violation in NodeConstraintComponent (http://www.w3.org/ns/shacl#NodeConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:node adc:AssessmentShape ; sh:path adc:assessment ]
+	Focus Node: <https://example.org/adc-release/2026-12-09/iris/card/1>
+	Value Node: <https://example.org/adc-demo/2026-11-26/iris/assessment/purpose>
+	Result Path: adc:assessment
+	Message: Value does not conform to Shape adc:AssessmentShape. See details for more information.
+	Details:
+		Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+			Severity: sh:Violation
+			Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:nodeKind sh:BlankNodeOrIRI ; sh:path oa:hasTarget ]
+			Focus Node: <https://example.org/adc-demo/2026-11-26/iris/assessment/purpose>
+			Result Path: oa:hasTarget
+			Message: Less than 1 values on <https://example.org/adc-demo/2026-11-26/iris/assessment/purpose>->oa:hasTarget

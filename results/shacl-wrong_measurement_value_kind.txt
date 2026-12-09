@@ -1,0 +1,10 @@
+Validation Report
+Conforms: False
+Results (1):
+Constraint Violation in NodeKindConstraintComponent (http://www.w3.org/ns/shacl#NodeKindConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:maxCount Literal("1", datatype=xsd:integer) ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:nodeKind sh:Literal ; sh:path dqv:value ]
+	Focus Node: <https://example.org/adc-demo/2026-11-26/iris/measurement/completeness>
+	Value Node: <urn:value>
+	Result Path: dqv:value
+	Message: Value is not of Node Kind sh:Literal

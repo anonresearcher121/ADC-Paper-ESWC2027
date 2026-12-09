@@ -1,0 +1,10 @@
+dataset,target,metric,numerator,denominator,reported,recomputed
+iris,https://example.org/adc-demo/2026-11-26/iris/distribution,https://example.org/adc/metrics/v1/cell-completeness,750,750,1.000000,1
+iris,https://example.org/adc-demo/2026-11-26/iris/distribution,https://example.org/adc/metrics/v1/distinct-row-proportion,149,150,0.993333,0.9933333333333333333333333333
+iris,https://example.org/adc-demo/2026-11-26/iris/distribution,https://example.org/adc/metrics/v1/label-coverage,150,150,1.000000,1
+digits,https://example.org/adc-wp2/2026-11-26/digits/distribution,https://example.org/adc-wp2/2026-11-26/metric/valid-digit-image-proportion,1797,1797,1.000000,1
+digits,https://example.org/adc-wp2/2026-11-26/digits/distribution,https://example.org/adc-wp2/2026-11-26/metric/distinct-image-content-proportion,1797,1797,1.000000,1
+text,https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv,https://example.org/adc/metrics/v1/cell-completeness,24,24,1.000000,1
+text,https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv,https://example.org/adc/metrics/v1/distinct-row-proportion,6,6,1.000000,1
+text,https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv,https://example.org/adc/metrics/v1/cell-completeness,32,32,1.000000,1
+text,https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv,https://example.org/adc/metrics/v1/distinct-row-proportion,8,8,1.000000,1

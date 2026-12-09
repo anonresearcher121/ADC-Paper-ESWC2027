@@ -1,0 +1,488 @@
+{
+  "@context": {
+    "adc": "https://example.org/adc/v0.2/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "oa": "http://www.w3.org/ns/oa#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/card/1",
+      "@type": [
+        "adc:AgenticDataCard",
+        "prov:Entity"
+      ],
+      "dct:conformsTo": {
+        "@id": "adc:profile"
+      },
+      "dcat:version": "1",
+      "dct:created": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "adc:dataset": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/dataset"
+      },
+      "adc:assessment": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/assessment/purpose"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/assessment/quality"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/assessment/limitations"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/dataset",
+      "@type": [
+        "dcat:Dataset",
+        "sc:Dataset",
+        "prov:Entity"
+      ],
+      "dct:title": "Optical Recognition of Handwritten Digits — PNG derivative",
+      "sc:name": "Optical Recognition of Handwritten Digits — PNG derivative",
+      "dct:description": "Local PNG export of 1,797 processed 8×8 digit-count matrices from scikit-learn 1.8.0, with original class encoded in filename. Not the full UCI dataset or raw scans.",
+      "sc:description": "Local PNG export of 1,797 processed 8×8 digit-count matrices from scikit-learn 1.8.0, with original class encoded in filename. Not the full UCI dataset or raw scans.",
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sc:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/exporter"
+      },
+      "sc:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/exporter"
+      },
+      "sc:url": {
+        "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html"
+      },
+      "dcat:landingPage": {
+        "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html"
+      },
+      "dct:issued": {
+        "@value": "2026-11-26",
+        "@type": "xsd:date"
+      },
+      "sc:datePublished": {
+        "@value": "2026-11-26",
+        "@type": "xsd:date"
+      },
+      "dcat:version": "1",
+      "sc:version": "1",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/export"
+      },
+      "dcat:distribution": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/distribution"
+      },
+      "sc:distribution": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/file/digits.zip"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset"
+        }
+      ],
+      "cr:recordSet": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/records"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator",
+      "@type": "prov:SoftwareAgent",
+      "sc:name": "WP2 deterministic metadata generator"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/exporter",
+      "@type": "sc:Organization",
+      "sc:name": "ADC research demonstration (local export; not original dataset creator)"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/export",
+      "@type": "prov:Activity",
+      "prov:used": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source",
+      "@type": "prov:Entity",
+      "dct:source": {
+        "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://doi.org/10.24432/C50P49"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.24432/C50P49",
+      "@type": "prov:Entity",
+      "dct:title": "UCI Optical Recognition of Handwritten Digits",
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/distribution",
+      "@type": [
+        "dcat:Distribution",
+        "prov:Entity"
+      ],
+      "dcat:downloadURL": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/bundle/digits.zip"
+      },
+      "dct:format": "application/zip",
+      "dcat:byteSize": {
+        "@value": "389858.0",
+        "@type": "xsd:decimal"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "ce30db0c17741bc3b5739c9c034bc122a79b2a8846fc3e4f0a9f5d1208068c98",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/export"
+      },
+      "dqv:hasQualityMeasurement": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/valid-digit-image-proportion"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/distinct-image-content-proportion"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/file/digits.zip",
+      "@type": "cr:FileObject",
+      "sc:name": "digits.zip",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/bundle/digits.zip"
+      },
+      "sc:contentSize": "389858 B",
+      "sc:encodingFormat": "application/zip",
+      "sc:sha256": "ce30db0c17741bc3b5739c9c034bc122a79b2a8846fc3e4f0a9f5d1208068c98"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset",
+      "@type": "cr:FileSet",
+      "sc:name": "Digit PNG files",
+      "cr:containedIn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/file/digits.zip"
+      },
+      "cr:includes": "*.png",
+      "sc:encodingFormat": "image/png",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/records",
+      "@type": "cr:RecordSet",
+      "sc:name": "digits",
+      "sc:description": "One record per PNG; digit class extracted from filename.",
+      "cr:field": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/filename"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/image"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/label"
+        }
+      ],
+      "cr:key": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/filename"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/filename",
+      "@type": "cr:Field",
+      "sc:name": "filename",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileSet": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset"
+        },
+        "cr:extract": {
+          "cr:fileProperty": "filename"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/image",
+      "@type": "cr:Field",
+      "sc:name": "image",
+      "cr:dataType": [
+        {
+          "@id": "sc:ImageObject"
+        }
+      ],
+      "cr:source": {
+        "cr:fileSet": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset"
+        },
+        "cr:extract": {
+          "cr:fileProperty": "content"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/records/label",
+      "@type": "cr:Field",
+      "sc:name": "label",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        },
+        {
+          "@id": "cr:Label"
+        }
+      ],
+      "cr:source": {
+        "cr:fileSet": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/fileset"
+        },
+        "cr:extract": {
+          "cr:fileProperty": "filename"
+        },
+        "cr:transform": {
+          "cr:regex": "^digit_([0-9])_[0-9]{4}\\.png$"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/consistency",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Consistency"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/metric/valid-digit-image-proportion",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/consistency"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Proportion of PNG archive members decoding to 8×8 greyscale arrays with integer counts 0–16."
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/valid-digit-image-proportion",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/distribution"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metric/valid-digit-image-proportion"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Uniqueness"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/metric/distinct-image-content-proportion",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Distinct decoded pixel matrices divided by number of PNG members, ignoring label and filename."
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/distinct-image-content-proportion",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/distribution"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metric/distinct-image-content-proportion"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/assessment/purpose",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "Suitable for small-scale digit classification experiments. The included images are reduced pixel-count arrays, not original scans.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:references": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/assessment/quality",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/distribution"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "All exported PNGs were checked for dimensions and pixel range; identical matrices are not proof of identical writers.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:references": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/valid-digit-image-proportion"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/distinct-image-content-proportion"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/assessment/limitations",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/digits/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "The class is encoded in the filename; avoid using filename as a feature when training. No independent label audit or writer-level partition is supplied.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:references": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/digits/profile",
+      "@type": "prov:Activity",
+      "prov:used": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/digits/file/digits.zip"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

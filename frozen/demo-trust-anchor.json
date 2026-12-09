@@ -1,0 +1,10 @@
+{
+  "issuer": "https://example.org/adc-demo/2026-11-26/iris/test-issuer",
+  "kid": "https://example.org/adc-demo/2026-11-26/iris/test-issuer#key-1",
+  "publicKeyJwk": {
+    "kty": "OKP",
+    "crv": "Ed25519",
+    "x": "7J5mlyu8n_oeIYJ7fbSaViZCW5LAFtgfk_xJ6e5dmrQ"
+  },
+  "scope": "Local checksum demo only; no independent authority."
+}

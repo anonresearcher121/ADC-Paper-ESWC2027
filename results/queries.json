@@ -1,0 +1,349 @@
+{
+  "queries": {
+    "dataset title": "SELECT ?v WHERE { ?c adc:dataset ?d . ?d dct:title ?v }",
+    "record sets": "SELECT DISTINCT ?r WHERE { ?c adc:dataset ?d . ?d cr:recordSet ?r }",
+    "assessments": "SELECT DISTINCT ?a WHERE { ?c adc:assessment ?a . ?a oa:hasTarget ?t ; dct:creator ?author }",
+    "measurements": "SELECT DISTINCT ?m WHERE { ?m a dqv:QualityMeasurement ; dqv:computedOn ?t ; dqv:isMeasurementOf ?metric ; dqv:value ?value }",
+    "credential links": "SELECT DISTINCT ?v WHERE { ?c adc:credential ?v }",
+    "source-specific sets": "SELECT DISTINCT ?r ?s WHERE { ?c adc:dataset ?d . ?d cr:recordSet ?r . ?r prov:wasDerivedFrom ?s }",
+    "usage policies": "SELECT DISTINCT ?p WHERE { ?r odrl:hasPolicy ?p }"
+  },
+  "results": [
+    {
+      "card": "minimal",
+      "query": "dataset title",
+      "rows": [
+        [
+          "Illustrative dataset"
+        ]
+      ]
+    },
+    {
+      "card": "minimal",
+      "query": "record sets",
+      "rows": []
+    },
+    {
+      "card": "minimal",
+      "query": "assessments",
+      "rows": []
+    },
+    {
+      "card": "minimal",
+      "query": "measurements",
+      "rows": []
+    },
+    {
+      "card": "minimal",
+      "query": "credential links",
+      "rows": []
+    },
+    {
+      "card": "minimal",
+      "query": "source-specific sets",
+      "rows": []
+    },
+    {
+      "card": "minimal",
+      "query": "usage policies",
+      "rows": []
+    },
+    {
+      "card": "composite",
+      "query": "dataset title",
+      "rows": [
+        [
+          "Illustrative composite corpus"
+        ]
+      ]
+    },
+    {
+      "card": "composite",
+      "query": "record sets",
+      "rows": [
+        [
+          "https://example.org/adc-wp1/fixture/composite/records/a"
+        ],
+        [
+          "https://example.org/adc-wp1/fixture/composite/records/b"
+        ]
+      ]
+    },
+    {
+      "card": "composite",
+      "query": "assessments",
+      "rows": []
+    },
+    {
+      "card": "composite",
+      "query": "measurements",
+      "rows": []
+    },
+    {
+      "card": "composite",
+      "query": "credential links",
+      "rows": []
+    },
+    {
+      "card": "composite",
+      "query": "source-specific sets",
+      "rows": [
+        [
+          "https://example.org/adc-wp1/fixture/composite/records/a",
+          "https://example.org/adc-wp1/fixture/composite/source/a"
+        ],
+        [
+          "https://example.org/adc-wp1/fixture/composite/records/b",
+          "https://example.org/adc-wp1/fixture/composite/source/b"
+        ]
+      ]
+    },
+    {
+      "card": "composite",
+      "query": "usage policies",
+      "rows": []
+    },
+    {
+      "card": "iris",
+      "query": "dataset title",
+      "rows": [
+        [
+          "Iris Species \u2014 scikit-learn CSV derivative"
+        ]
+      ]
+    },
+    {
+      "card": "iris",
+      "query": "record sets",
+      "rows": [
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/records"
+        ]
+      ]
+    },
+    {
+      "card": "iris",
+      "query": "assessments",
+      "rows": [
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/assessment/purpose"
+        ],
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/assessment/variant"
+        ],
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/assessment/quality"
+        ],
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/assessment/limitations"
+        ]
+      ]
+    },
+    {
+      "card": "iris",
+      "query": "measurements",
+      "rows": [
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/measurement/completeness"
+        ],
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/measurement/unique-rows"
+        ],
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/measurement/label-coverage"
+        ]
+      ]
+    },
+    {
+      "card": "iris",
+      "query": "credential links",
+      "rows": [
+        [
+          "https://example.org/adc-release/2026-12-09/iris/credential/1"
+        ]
+      ]
+    },
+    {
+      "card": "iris",
+      "query": "source-specific sets",
+      "rows": []
+    },
+    {
+      "card": "iris",
+      "query": "usage policies",
+      "rows": [
+        [
+          "https://example.org/adc-demo/2026-11-26/iris/policy"
+        ]
+      ]
+    },
+    {
+      "card": "digits",
+      "query": "dataset title",
+      "rows": [
+        [
+          "Optical Recognition of Handwritten Digits \u2014 PNG derivative"
+        ]
+      ]
+    },
+    {
+      "card": "digits",
+      "query": "record sets",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/digits/records"
+        ]
+      ]
+    },
+    {
+      "card": "digits",
+      "query": "assessments",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/digits/assessment/purpose"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/digits/assessment/quality"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/digits/assessment/limitations"
+        ]
+      ]
+    },
+    {
+      "card": "digits",
+      "query": "measurements",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/valid-digit-image-proportion"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/digits/measurement/distribution/distinct-image-content-proportion"
+        ]
+      ]
+    },
+    {
+      "card": "digits",
+      "query": "credential links",
+      "rows": [
+        [
+          "https://example.org/adc-release/2026-12-09/digits/credential/1"
+        ]
+      ]
+    },
+    {
+      "card": "digits",
+      "query": "source-specific sets",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/digits/records",
+          "https://example.org/adc-wp2/2026-11-26/digits/sklearn-source"
+        ]
+      ]
+    },
+    {
+      "card": "digits",
+      "query": "usage policies",
+      "rows": [
+        [
+          "https://example.org/adc-release/2026-12-09/digits/policy/1"
+        ]
+      ]
+    },
+    {
+      "card": "text",
+      "query": "dataset title",
+      "rows": [
+        [
+          "scikit-learn dataset documentation \u2014 text corpus"
+        ]
+      ]
+    },
+    {
+      "card": "text",
+      "query": "record sets",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/records/toy"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/records/other"
+        ]
+      ]
+    },
+    {
+      "card": "text",
+      "query": "assessments",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/assessment/purpose"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/assessment/licence"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/assessment/source"
+        ]
+      ]
+    },
+    {
+      "card": "text",
+      "query": "measurements",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/measurement/text-toy.csv/cell-completeness"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/measurement/text-toy.csv/distinct-row-proportion"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/measurement/text-other.csv/cell-completeness"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/measurement/text-other.csv/distinct-row-proportion"
+        ]
+      ]
+    },
+    {
+      "card": "text",
+      "query": "credential links",
+      "rows": [
+        [
+          "https://example.org/adc-release/2026-12-09/text/credential/1"
+        ],
+        [
+          "https://example.org/adc-release/2026-12-09/text/credential/2"
+        ],
+        [
+          "https://example.org/adc-release/2026-12-09/text/credential/3"
+        ]
+      ]
+    },
+    {
+      "card": "text",
+      "query": "source-specific sets",
+      "rows": [
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/records/toy",
+          "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+        ],
+        [
+          "https://example.org/adc-wp2/2026-11-26/text/records/other",
+          "https://example.org/adc-wp2/2026-11-26/text/source/other"
+        ]
+      ]
+    },
+    {
+      "card": "text",
+      "query": "usage policies",
+      "rows": [
+        [
+          "https://example.org/adc-release/2026-12-09/text/policy/1"
+        ],
+        [
+          "https://example.org/adc-release/2026-12-09/text/policy/2"
+        ]
+      ]
+    }
+  ]
+}

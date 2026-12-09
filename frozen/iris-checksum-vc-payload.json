@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    {
+      "spdx": "http://spdx.org/rdf/terms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#"
+    }
+  ],
+  "id": "https://example.org/adc-demo/2026-11-26/iris/credential/sha256",
+  "type": [
+    "VerifiableCredential"
+  ],
+  "issuer": "https://example.org/adc-demo/2026-11-26/iris/test-issuer",
+  "validFrom": "2026-11-26T12:39:00Z",
+  "credentialSubject": {
+    "id": "https://example.org/adc-demo/2026-11-26/iris/distribution",
+    "spdx:checksum": {
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "spdx:checksumAlgorithm_sha256"
+      },
+      "spdx:checksumValue": {
+        "@value": "b6b8efc86732bc48c9fbddba53e2c191fd4f263c0ee98e2b1b7d3543e8d2121d",
+        "@type": "xsd:hexBinary"
+      }
+    }
+  }
+}

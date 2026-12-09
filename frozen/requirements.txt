@@ -1,0 +1,4 @@
+rdflib==7.5.0
+cryptography==46.0.4
+# Required for actual SHACL validation; pin after WP2 installation/tests.
+pyshacl>=0.30,<1

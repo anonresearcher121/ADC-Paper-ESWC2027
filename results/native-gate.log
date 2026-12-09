@@ -1,0 +1,57 @@
+[
+  {
+    "dataset": "iris",
+    "recordSet": "https://example.org/adc-demo/2026-11-26/iris/records",
+    "expected": 150,
+    "observed": 150,
+    "status": "PASS",
+    "values_verified": true
+  },
+  {
+    "dataset": "digits",
+    "recordSet": "https://example.org/adc-wp2/2026-11-26/digits/records",
+    "expected": 1797,
+    "observed": 1797,
+    "status": "PASS",
+    "values_verified": true
+  },
+  {
+    "dataset": "text",
+    "recordSet": "https://example.org/adc-wp2/2026-11-26/text/records/other",
+    "expected": 8,
+    "observed": 8,
+    "status": "PASS",
+    "values_verified": true
+  },
+  {
+    "dataset": "text",
+    "recordSet": "https://example.org/adc-wp2/2026-11-26/text/records/toy",
+    "expected": 6,
+    "observed": 6,
+    "status": "PASS",
+    "values_verified": true
+  }
+]
+
+WARNING:absl:Found the following 1 warning(s) during the validation:
+  -  [Metadata(Iris Species — scikit-learn CSV derivative)] Property "http://mlcommons.org/croissant/citeAs" is recommended, but does not exist.
+127.0.0.1 - - [09/Dec/2026 14:00:54] "GET /resource/0/iris.csv HTTP/1.1" 200 -
+
+Downloading http://127.0.0.1:51619/resource/0/iris.csv...:   0%|          | 0.00/3.78k [00:00<?, ?iB/s]
+Downloading http://127.0.0.1:51619/resource/0/iris.csv...: 100%|██████████| 3.78k/3.78k [00:00<00:00, 11.9MiB/s]
+WARNING:absl:Found the following 1 warning(s) during the validation:
+  -  [Metadata(Optical Recognition of Handwritten Digits — PNG derivative)] Property "http://mlcommons.org/croissant/citeAs" is recommended, but does not exist.
+127.0.0.1 - - [09/Dec/2026 14:00:54] "GET /resource/3/digits.zip HTTP/1.1" 200 -
+
+Downloading http://127.0.0.1:51619/resource/3/digits.zip...:   0%|          | 0.00/381k [00:00<?, ?iB/s]
+Downloading http://127.0.0.1:51619/resource/3/digits.zip...: 100%|██████████| 381k/381k [00:00<00:00, 206MiB/s]
+WARNING:absl:Found the following 1 warning(s) during the validation:
+  -  [Metadata(scikit-learn dataset documentation — text corpus)] Property "http://mlcommons.org/croissant/citeAs" is recommended, but does not exist.
+127.0.0.1 - - [09/Dec/2026 14:01:01] "GET /resource/4/text-other.csv HTTP/1.1" 200 -
+
+Downloading http://127.0.0.1:51619/resource/4/text-other.csv...:   0%|          | 0.00/28.5k [00:00<?, ?iB/s]
+Downloading http://127.0.0.1:51619/resource/4/text-other.csv...: 100%|██████████| 28.5k/28.5k [00:00<00:00, 91.0MiB/s]
+127.0.0.1 - - [09/Dec/2026 14:01:01] "GET /resource/2/text-toy.csv HTTP/1.1" 200 -
+
+Downloading http://127.0.0.1:51619/resource/2/text-toy.csv...:   0%|          | 0.00/15.4k [00:00<?, ?iB/s]
+Downloading http://127.0.0.1:51619/resource/2/text-toy.csv...: 100%|██████████| 15.4k/15.4k [00:00<00:00, 52.7MiB/s]

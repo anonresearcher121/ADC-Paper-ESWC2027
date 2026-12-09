@@ -1,0 +1,113 @@
+{
+  "status_counts": {
+    "PASS": 323,
+    "BLOCKED": 1
+  },
+  "groups": {
+    "2.1 consistency": {
+      "PASS": 2
+    },
+    "2.1 native SHACL": {
+      "PASS": 18
+    },
+    "2.1 preflight E1": {
+      "PASS": 5
+    },
+    "2.1 profile inspection": {
+      "PASS": 18
+    },
+    "2.1 proposed E1": {
+      "PASS": 3
+    },
+    "2.2 RDF": {
+      "PASS": 9
+    },
+    "2.2 SPARQL": {
+      "PASS": 35
+    },
+    "2.2 native Croissant": {
+      "PASS": 3
+    },
+    "2.2 native adapter": {
+      "PASS": 6
+    },
+    "2.2 profile limitation": {
+      "PASS": 1
+    },
+    "2.2 projection": {
+      "PASS": 47
+    },
+    "2.3 data": {
+      "PASS": 6
+    },
+    "2.3 extraction": {
+      "PASS": 20
+    },
+    "2.3 provenance": {
+      "PASS": 7
+    },
+    "2.4 DQV": {
+      "PASS": 9
+    },
+    "2.5 ODRL": {
+      "PASS": 17
+    },
+    "2.6 VC": {
+      "PASS": 20
+    },
+    "2.7 resolver": {
+      "PASS": 16,
+      "BLOCKED": 1
+    },
+    "release composition": {
+      "PASS": 6
+    },
+    "release conformance": {
+      "PASS": 3
+    },
+    "release credentials": {
+      "PASS": 48
+    },
+    "release data": {
+      "PASS": 1
+    },
+    "release exchange": {
+      "PASS": 2
+    },
+    "release policies": {
+      "PASS": 12
+    },
+    "release structure": {
+      "PASS": 9
+    }
+  },
+  "graph_triples": {
+    "empty": 6,
+    "minimal": 11,
+    "composite": 43,
+    "iris": 236,
+    "digits": 197,
+    "text": 364
+  },
+  "versions": {
+    "python": "3.14.5",
+    "rdflib": "7.6.0",
+    "cryptography": "46.0.4",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pillow": "12.3.0",
+    "pyshacl": "0.40.2",
+    "mlcroissant": "1.1.1"
+  },
+  "failures": [],
+  "blocked": [
+    {
+      "group": "2.7 resolver",
+      "test": "symlink escape",
+      "expected": "native execution",
+      "observed": "not evaluated",
+      "status": "BLOCKED",
+      "detail": "OS denied symlink creation; not evaluated: [WinError 1314] A required privilege is not held by the client: [local temporary paths redacted]"
+    }
+  ]
+}

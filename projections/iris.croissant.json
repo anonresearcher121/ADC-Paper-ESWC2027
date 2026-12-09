@@ -1,0 +1,164 @@
+{
+  "@context": {
+    "@language": null,
+    "@vocab": "http://schema.org/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "annotation": "cr:annotation",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "containedIn": "cr:containedIn",
+    "equivalentProperty": "cr:equivalentProperty",
+    "excludes": "cr:excludes",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "readLines": "cr:readLines",
+    "sdVersion": "cr:sdVersion",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "unArchive": "cr:unArchive",
+    "value": "cr:value",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "conformsTo": "dct:conformsTo"
+  },
+  "@id": "https://example.org/adc-demo/2026-11-26/iris/dataset",
+  "@type": "sc:Dataset",
+  "recordSet": [
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/records",
+      "@type": "cr:RecordSet",
+      "field": [
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/petal_length_cm",
+          "@type": "cr:Field",
+          "dataType": "sc:Float",
+          "source": {
+            "extract": {
+              "column": "petal_length_cm"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+            }
+          },
+          "name": "petal_length_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/petal_width_cm",
+          "@type": "cr:Field",
+          "dataType": "sc:Float",
+          "source": {
+            "extract": {
+              "column": "petal_width_cm"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+            }
+          },
+          "name": "petal_width_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/sepal_length_cm",
+          "@type": "cr:Field",
+          "dataType": "sc:Float",
+          "source": {
+            "extract": {
+              "column": "sepal_length_cm"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+            }
+          },
+          "name": "sepal_length_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/sepal_width_cm",
+          "@type": "cr:Field",
+          "dataType": "sc:Float",
+          "source": {
+            "extract": {
+              "column": "sepal_width_cm"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+            }
+          },
+          "name": "sepal_width_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/species",
+          "@type": "cr:Field",
+          "dataType": [
+            "cr:Label",
+            "sc:Text"
+          ],
+          "source": {
+            "extract": {
+              "column": "species"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+            }
+          },
+          "name": "species"
+        }
+      ],
+      "description": "One labelled flower observation per CSV row.",
+      "name": "flowers"
+    }
+  ],
+  "creator": {
+    "@id": "https://example.org/adc-demo/2026-11-26/iris/exporter",
+    "@type": "sc:Organization",
+    "name": "ADC demonstration project (local CSV export only)"
+  },
+  "datePublished": "2026-11-26",
+  "description": "Local CSV export of the corrected scikit-learn Iris data: four flower measurements in centimetres and one species label. Not the exact Kaggle Iris.csv distribution.",
+  "distribution": [
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/file",
+      "@type": "cr:FileObject",
+      "contentSize": "3870 B",
+      "contentUrl": "https://example.org/adc-demo/bundle/iris.csv",
+      "encodingFormat": "text/csv",
+      "name": "iris.csv",
+      "sha256": "b6b8efc86732bc48c9fbddba53e2c191fd4f263c0ee98e2b1b7d3543e8d2121d"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "name": "Iris Species — scikit-learn CSV derivative",
+  "url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html",
+  "version": "1",
+  "conformsTo": "http://mlcommons.org/croissant/1.1"
+}

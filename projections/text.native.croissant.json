@@ -1,0 +1,232 @@
+{
+  "@context": {
+    "@language": null,
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "annotation": "cr:annotation",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "containedIn": "cr:containedIn",
+    "equivalentProperty": "cr:equivalentProperty",
+    "excludes": "cr:excludes",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "readLines": "cr:readLines",
+    "sdVersion": "cr:sdVersion",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "unArchive": "cr:unArchive",
+    "value": "cr:value",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "conformsTo": "dct:conformsTo",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "repeated": "cr:repeated",
+    "path": "cr:path"
+  },
+  "@id": "https://example.org/adc-wp2/2026-11-26/text/dataset",
+  "@type": "sc:Dataset",
+  "recordSet": [
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other",
+      "@type": "cr:RecordSet",
+      "field": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/document_id",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "column": "document_id"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+            }
+          },
+          "name": "document_id"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/filename",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "column": "filename"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+            }
+          },
+          "name": "filename"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/source_iri",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "equivalentProperty": "prov:wasDerivedFrom",
+          "source": {
+            "extract": {
+              "column": "source_iri"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+            }
+          },
+          "name": "source_iri"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/text",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "column": "text"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+            }
+          },
+          "name": "text"
+        }
+      ],
+      "key": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/document_id"
+      },
+      "description": "other materialised subset",
+      "name": "other"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy",
+      "@type": "cr:RecordSet",
+      "field": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/document_id",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "column": "document_id"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+            }
+          },
+          "name": "document_id"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/filename",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "column": "filename"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+            }
+          },
+          "name": "filename"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/source_iri",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "equivalentProperty": "prov:wasDerivedFrom",
+          "source": {
+            "extract": {
+              "column": "source_iri"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+            }
+          },
+          "name": "source_iri"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/text",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "source": {
+            "extract": {
+              "column": "text"
+            },
+            "fileObject": {
+              "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+            }
+          },
+          "name": "text"
+        }
+      ],
+      "key": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/document_id"
+      },
+      "description": "toy materialised subset",
+      "name": "toy"
+    }
+  ],
+  "creator": {
+    "@id": "https://example.org/adc-wp2/2026-11-26/exporter",
+    "@type": "sc:Organization",
+    "name": "ADC research demonstration (local export; not original dataset creator)"
+  },
+  "datePublished": "2026-11-26",
+  "description": "Local corpus of installed scikit-learn 1.8.0 dataset-description reStructuredText documents; two materialised subsets (toy descriptions and other descriptions), with per-document original-source IRIs. Technical fixture, not a standard NLP benchmark.",
+  "distribution": [
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv",
+      "@type": "cr:FileObject",
+      "contentSize": "29186 B",
+      "contentUrl": "https://example.org/adc-wp2/2026-11-26/bundle/text-other.csv",
+      "encodingFormat": "text/csv",
+      "name": "text-other.csv",
+      "sha256": "2f3a27f9d64502501d9f0e3201b80fbc4534be9a6432609d2f2951c03523344c"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv",
+      "@type": "cr:FileObject",
+      "contentSize": "15731 B",
+      "contentUrl": "https://example.org/adc-wp2/2026-11-26/bundle/text-toy.csv",
+      "encodingFormat": "text/csv",
+      "name": "text-toy.csv",
+      "sha256": "d38c6b1f1f12267478474b930f15550e736a86d71a193c29d4cda5f885fd9323"
+    }
+  ],
+  "license": "https://spdx.org/licenses/BSD-3-Clause.html",
+  "name": "scikit-learn dataset documentation — text corpus",
+  "url": "https://scikit-learn.org/stable/datasets.html",
+  "version": "1",
+  "conformsTo": "http://mlcommons.org/croissant/1.1"
+}

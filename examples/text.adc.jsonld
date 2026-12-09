@@ -1,0 +1,1039 @@
+{
+  "@context": {
+    "adc": "https://example.org/adc/v0.2/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "oa": "http://www.w3.org/ns/oa#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/text/card/1",
+      "@type": [
+        "adc:AgenticDataCard",
+        "prov:Entity"
+      ],
+      "dct:conformsTo": {
+        "@id": "adc:profile"
+      },
+      "dcat:version": "2",
+      "dct:created": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-release/2026-12-09/metadata-agent"
+      },
+      "adc:dataset": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/dataset"
+      },
+      "adc:assessment": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/assessment/purpose"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/assessment/licence"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/assessment/source"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/card/1"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-release/2026-12-09/text/metadata-revision"
+      },
+      "adc:credential": [
+        {
+          "@id": "https://example.org/adc-release/2026-12-09/text/credential/1"
+        },
+        {
+          "@id": "https://example.org/adc-release/2026-12-09/text/credential/2"
+        },
+        {
+          "@id": "https://example.org/adc-release/2026-12-09/text/credential/3"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/dataset",
+      "@type": [
+        "dcat:Dataset",
+        "sc:Dataset",
+        "prov:Entity"
+      ],
+      "dct:title": "scikit-learn dataset documentation — text corpus",
+      "sc:name": "scikit-learn dataset documentation — text corpus",
+      "dct:description": "Local corpus of installed scikit-learn 1.8.0 dataset-description reStructuredText documents; two materialised subsets (toy descriptions and other descriptions), with per-document original-source IRIs. Technical fixture, not a standard NLP benchmark.",
+      "sc:description": "Local corpus of installed scikit-learn 1.8.0 dataset-description reStructuredText documents; two materialised subsets (toy descriptions and other descriptions), with per-document original-source IRIs. Technical fixture, not a standard NLP benchmark.",
+      "dct:license": {
+        "@id": "https://spdx.org/licenses/BSD-3-Clause.html"
+      },
+      "sc:license": {
+        "@id": "https://spdx.org/licenses/BSD-3-Clause.html"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/exporter"
+      },
+      "sc:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/exporter"
+      },
+      "sc:url": {
+        "@id": "https://scikit-learn.org/stable/datasets.html"
+      },
+      "dcat:landingPage": {
+        "@id": "https://scikit-learn.org/stable/datasets.html"
+      },
+      "dct:issued": {
+        "@value": "2026-11-26",
+        "@type": "xsd:date"
+      },
+      "sc:datePublished": {
+        "@value": "2026-11-26",
+        "@type": "xsd:date"
+      },
+      "dcat:version": "1",
+      "sc:version": "1",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/export"
+      },
+      "dcat:distribution": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/distribution"
+      },
+      "sc:distribution": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+        }
+      ],
+      "cr:recordSet": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other"
+        }
+      ],
+      "dct:hasPart": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator",
+      "@type": "prov:SoftwareAgent",
+      "sc:name": "WP2 deterministic metadata generator"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/exporter",
+      "@type": "sc:Organization",
+      "sc:name": "ADC research demonstration (local export; not original dataset creator)"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/export",
+      "@type": "prov:Activity",
+      "prov:used": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy",
+      "@type": [
+        "dcat:Dataset",
+        "prov:Entity",
+        "prov:Collection"
+      ],
+      "dct:title": "toy source documents",
+      "prov:hadMember": [
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/breast_cancer.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/diabetes.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/digits.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/iris.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/linnerud.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/wine_data.rst"
+        }
+      ],
+      "dct:description": "Materialised toy collection of scikit-learn 1.8.0 dataset descriptions; separately addressable input collection, from the same upstream package.",
+      "dcat:distribution": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy/distribution"
+      },
+      "dct:source": {
+        "@id": "https://github.com/scikit-learn/scikit-learn/tree/1.8.0/sklearn/datasets/descr"
+      }
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/breast_cancer.rst",
+      "@type": "prov:Entity",
+      "dct:title": "breast_cancer.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/diabetes.rst",
+      "@type": "prov:Entity",
+      "dct:title": "diabetes.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/digits.rst",
+      "@type": "prov:Entity",
+      "dct:title": "digits.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/iris.rst",
+      "@type": "prov:Entity",
+      "dct:title": "iris.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/linnerud.rst",
+      "@type": "prov:Entity",
+      "dct:title": "linnerud.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/wine_data.rst",
+      "@type": "prov:Entity",
+      "dct:title": "wine_data.rst"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv",
+      "@type": "cr:FileObject",
+      "sc:name": "text-toy.csv",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/bundle/text-toy.csv"
+      },
+      "sc:contentSize": "15731 B",
+      "sc:encodingFormat": "text/csv",
+      "sc:sha256": "d38c6b1f1f12267478474b930f15550e736a86d71a193c29d4cda5f885fd9323",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+      },
+      "dqv:hasQualityMeasurement": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-toy.csv/cell-completeness"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-toy.csv/distinct-row-proportion"
+        }
+      ],
+      "odrl:hasPolicy": {
+        "@id": "https://example.org/adc-release/2026-12-09/text/policy/1"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy",
+      "@type": [
+        "cr:RecordSet",
+        "prov:Entity"
+      ],
+      "sc:name": "toy",
+      "sc:description": "toy materialised subset",
+      "cr:field": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/document_id"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/filename"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/source_iri"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/text"
+        }
+      ],
+      "cr:key": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/document_id"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/document_id",
+      "@type": "cr:Field",
+      "sc:name": "document_id",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+        },
+        "cr:extract": {
+          "cr:column": "document_id"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/filename",
+      "@type": "cr:Field",
+      "sc:name": "filename",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+        },
+        "cr:extract": {
+          "cr:column": "filename"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/source_iri",
+      "@type": "cr:Field",
+      "sc:name": "source_iri",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+        },
+        "cr:extract": {
+          "cr:column": "source_iri"
+        }
+      },
+      "cr:equivalentProperty": {
+        "@id": "prov:wasDerivedFrom"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/toy/text",
+      "@type": "cr:Field",
+      "sc:name": "text",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+        },
+        "cr:extract": {
+          "cr:column": "text"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/completeness",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Completeness"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/cell-completeness",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/completeness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Nonmissing cells divided by all cells in the specified rectangular table, including all declared columns; empty strings are missing in this reference CSV implementation.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-toy.csv/cell-completeness",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc/metrics/v1/cell-completeness"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Uniqueness"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/distinct-row-proportion",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Number of distinct row tuples (all declared columns, including label; missing values normalised consistently) divided by total row count; not evidence of duplicate entities.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-toy.csv/distinct-row-proportion",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc/metrics/v1/distinct-row-proportion"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other",
+      "@type": [
+        "dcat:Dataset",
+        "prov:Entity",
+        "prov:Collection"
+      ],
+      "dct:title": "other source documents",
+      "prov:hadMember": [
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/california_housing.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/covtype.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/kddcup99.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/lfw.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/olivetti_faces.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/rcv1.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/species_distributions.rst"
+        },
+        {
+          "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/twenty_newsgroups.rst"
+        }
+      ],
+      "dct:description": "Materialised other collection of scikit-learn 1.8.0 dataset descriptions; separately addressable input collection, from the same upstream package.",
+      "dcat:distribution": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other/distribution"
+      },
+      "dct:source": {
+        "@id": "https://github.com/scikit-learn/scikit-learn/tree/1.8.0/sklearn/datasets/descr"
+      }
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/california_housing.rst",
+      "@type": "prov:Entity",
+      "dct:title": "california_housing.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/covtype.rst",
+      "@type": "prov:Entity",
+      "dct:title": "covtype.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/kddcup99.rst",
+      "@type": "prov:Entity",
+      "dct:title": "kddcup99.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/lfw.rst",
+      "@type": "prov:Entity",
+      "dct:title": "lfw.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/olivetti_faces.rst",
+      "@type": "prov:Entity",
+      "dct:title": "olivetti_faces.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/rcv1.rst",
+      "@type": "prov:Entity",
+      "dct:title": "rcv1.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/species_distributions.rst",
+      "@type": "prov:Entity",
+      "dct:title": "species_distributions.rst"
+    },
+    {
+      "@id": "https://github.com/scikit-learn/scikit-learn/blob/1.8.0/sklearn/datasets/descr/twenty_newsgroups.rst",
+      "@type": "prov:Entity",
+      "dct:title": "twenty_newsgroups.rst"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv",
+      "@type": "cr:FileObject",
+      "sc:name": "text-other.csv",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/bundle/text-other.csv"
+      },
+      "sc:contentSize": "29186 B",
+      "sc:encodingFormat": "text/csv",
+      "sc:sha256": "2f3a27f9d64502501d9f0e3201b80fbc4534be9a6432609d2f2951c03523344c",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other"
+      },
+      "dqv:hasQualityMeasurement": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-other.csv/cell-completeness"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-other.csv/distinct-row-proportion"
+        }
+      ],
+      "odrl:hasPolicy": {
+        "@id": "https://example.org/adc-release/2026-12-09/text/policy/2"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other",
+      "@type": [
+        "cr:RecordSet",
+        "prov:Entity"
+      ],
+      "sc:name": "other",
+      "sc:description": "other materialised subset",
+      "cr:field": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/document_id"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/filename"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/source_iri"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/text"
+        }
+      ],
+      "cr:key": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/document_id"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/document_id",
+      "@type": "cr:Field",
+      "sc:name": "document_id",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+        },
+        "cr:extract": {
+          "cr:column": "document_id"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/filename",
+      "@type": "cr:Field",
+      "sc:name": "filename",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+        },
+        "cr:extract": {
+          "cr:column": "filename"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/source_iri",
+      "@type": "cr:Field",
+      "sc:name": "source_iri",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+        },
+        "cr:extract": {
+          "cr:column": "source_iri"
+        }
+      },
+      "cr:equivalentProperty": {
+        "@id": "prov:wasDerivedFrom"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/records/other/text",
+      "@type": "cr:Field",
+      "sc:name": "text",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+        },
+        "cr:extract": {
+          "cr:column": "text"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-other.csv/cell-completeness",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc/metrics/v1/cell-completeness"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/measurement/text-other.csv/distinct-row-proportion",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc/metrics/v1/distinct-row-proportion"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/distribution",
+      "@type": [
+        "dcat:Distribution",
+        "prov:Entity"
+      ],
+      "dcat:downloadURL": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/bundle/text-corpus.zip"
+      },
+      "dct:format": "application/zip",
+      "dcat:byteSize": {
+        "@value": "18706.0",
+        "@type": "xsd:decimal"
+      },
+      "dct:license": {
+        "@id": "https://spdx.org/licenses/BSD-3-Clause.html"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "979ca000602f9777fff8f8dbb1ce758bc161552ba9e596034630ea33040c2d4a",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/export"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/assessment/purpose",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "Small real technical-document collection for testing text ingestion, evidence links and source-specific provenance; not representative of general language or a standard ML benchmark.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:references": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/assessment/licence",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "Package is distributed under BSD-3-Clause; original package notice retained. This does not independently establish rights to third-party material quoted in the documentation.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:references": [
+        {
+          "@id": "https://scikit-learn.org/stable/datasets.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/assessment/source",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/text/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "Each materialised subset has distinct provenance and each row identifies its source document. Subset membership can be checked using actual CSV rows.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:references": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/profile",
+      "@type": "prov:Activity",
+      "prov:used": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/metadata-generator"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-11-26T16:06:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/metadata-agent",
+      "@type": "prov:SoftwareAgent",
+      "rdfs:label": "ADC demonstration metadata generator"
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/text/metadata-revision",
+      "@type": "prov:Activity",
+      "prov:used": [
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/card/1"
+        },
+        {
+          "@id": "https://example.org/adc-wp2/2026-11-26/text/dataset"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-release/2026-12-09/metadata-agent"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/issuer",
+      "@type": "prov:Agent",
+      "rdfs:label": "Local demonstration checksum issuer"
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/source/toy/distribution",
+      "@type": [
+        "dcat:Distribution",
+        "prov:Entity"
+      ],
+      "dcat:downloadURL": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/bundle/text-toy.csv"
+      },
+      "dct:format": "text/csv",
+      "dcat:byteSize": {
+        "@value": "15731.0",
+        "@type": "xsd:decimal"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "d38c6b1f1f12267478474b930f15550e736a86d71a193c29d4cda5f885fd9323",
+          "@type": "xsd:hexBinary"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp2/2026-11-26/text/source/other/distribution",
+      "@type": [
+        "dcat:Distribution",
+        "prov:Entity"
+      ],
+      "dcat:downloadURL": {
+        "@id": "https://example.org/adc-wp2/2026-11-26/bundle/text-other.csv"
+      },
+      "dct:format": "text/csv",
+      "dcat:byteSize": {
+        "@value": "29186.0",
+        "@type": "xsd:decimal"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "2f3a27f9d64502501d9f0e3201b80fbc4534be9a6432609d2f2951c03523344c",
+          "@type": "xsd:hexBinary"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/text/policy/1",
+      "@type": "odrl:Set",
+      "dct:source": {
+        "@id": "https://spdx.org/licenses/BSD-3-Clause.html"
+      },
+      "dct:description": "Illustrative partial expression of package notice/attribution on redistribution. Does not establish rights to third-party quoted content; full licence and applicable rights prevail.",
+      "odrl:permission": [
+        {
+          "@type": "odrl:Permission",
+          "odrl:target": {
+            "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+          },
+          "odrl:action": {
+            "@id": "odrl:distribute"
+          },
+          "odrl:duty": [
+            {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:attribute"
+              },
+              "odrl:target": {
+                "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-toy.csv"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/text/policy/2",
+      "@type": "odrl:Set",
+      "dct:source": {
+        "@id": "https://spdx.org/licenses/BSD-3-Clause.html"
+      },
+      "dct:description": "Illustrative partial expression of package notice/attribution on redistribution. Does not establish rights to third-party quoted content; full licence and applicable rights prevail.",
+      "odrl:permission": [
+        {
+          "@type": "odrl:Permission",
+          "odrl:target": {
+            "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+          },
+          "odrl:action": {
+            "@id": "odrl:distribute"
+          },
+          "odrl:duty": [
+            {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:attribute"
+              },
+              "odrl:target": {
+                "@id": "https://example.org/adc-wp2/2026-11-26/text/file/text-other.csv"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/text/credential/1",
+      "@type": [
+        "dcat:Resource",
+        "prov:Entity"
+      ],
+      "dct:format": "application/vc+jwt",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-release/2026-12-09/text/credential/1.vc.jwt"
+      },
+      "dct:description": "Local demo issuer SHA-256 checksum credential for exact distribution bytes; not an endorsement.",
+      "dct:creator": {
+        "@id": "https://example.org/adc-release/2026-12-09/issuer"
+      },
+      "dct:created": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/text/credential/2",
+      "@type": [
+        "dcat:Resource",
+        "prov:Entity"
+      ],
+      "dct:format": "application/vc+jwt",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-release/2026-12-09/text/credential/2.vc.jwt"
+      },
+      "dct:description": "Local demo issuer SHA-256 checksum credential for exact distribution bytes; not an endorsement.",
+      "dct:creator": {
+        "@id": "https://example.org/adc-release/2026-12-09/issuer"
+      },
+      "dct:created": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/text/credential/3",
+      "@type": [
+        "dcat:Resource",
+        "prov:Entity"
+      ],
+      "dct:format": "application/vc+jwt",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-release/2026-12-09/text/credential/3.vc.jwt"
+      },
+      "dct:description": "Local demo issuer SHA-256 checksum credential for exact distribution bytes; not an endorsement.",
+      "dct:creator": {
+        "@id": "https://example.org/adc-release/2026-12-09/issuer"
+      },
+      "dct:created": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

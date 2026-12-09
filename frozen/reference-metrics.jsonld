@@ -1,0 +1,113 @@
+{
+  "@context": {
+    "adc": "https://example.org/adc/v0.2/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "oa": "http://www.w3.org/ns/oa#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/accuracy",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Accuracy"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/completeness",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Completeness"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/consistency",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Consistency"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Uniqueness"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/cell-completeness",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/completeness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Nonmissing cells divided by all cells in the specified rectangular table, including all declared columns; empty strings are missing in this reference CSV implementation.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/record-completeness",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/completeness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Rows with every declared field populated divided by all rows; same missingness convention as cell completeness.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/label-coverage",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/completeness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Rows with a populated value in the single specified classification label field divided by all rows; not label accuracy.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/distinct-row-proportion",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Number of distinct row tuples (all declared columns, including label; missing values normalised consistently) divided by total row count; not evidence of duplicate entities.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/integrity-rule-satisfaction",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/consistency"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Number of passed applicable checks divided by total applicable checks in an explicitly identified rule set and evaluation scope; unknown checks are not silently counted as passes.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/audited-label-accuracy",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/accuracy"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Number of audited labels agreeing with a specified independent reference divided by number of comparable audited labels; report audit sample separately.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    }
+  ]
+}

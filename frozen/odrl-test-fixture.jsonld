@@ -1,0 +1,72 @@
+{
+  "@context": {
+    "adc": "https://example.org/adc/v0.2/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "oa": "http://www.w3.org/ns/oa#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/fixture/policy",
+      "@type": "odrl:Set",
+      "dct:description": "Synthetic policy test only; no real dataset rights asserted.",
+      "odrl:permission": [
+        {
+          "@type": "odrl:Permission",
+          "odrl:target": {
+            "@id": "https://example.org/adc-demo/2026-11-26/fixture/dataset"
+          },
+          "odrl:action": {
+            "@id": "odrl:use"
+          },
+          "odrl:constraint": [
+            {
+              "@type": "odrl:Constraint",
+              "odrl:leftOperand": {
+                "@id": "odrl:dateTime"
+              },
+              "odrl:operator": {
+                "@id": "odrl:lt"
+              },
+              "odrl:rightOperand": {
+                "@value": "2027-01-01T00:00:00Z",
+                "@type": "xsd:dateTime"
+              }
+            }
+          ],
+          "odrl:duty": [
+            {
+              "@type": "odrl:Duty",
+              "odrl:target": {
+                "@id": "https://example.org/adc-demo/2026-11-26/fixture/dataset"
+              },
+              "odrl:action": {
+                "@id": "odrl:attribute"
+              }
+            }
+          ]
+        }
+      ],
+      "odrl:prohibition": [
+        {
+          "@type": "odrl:Prohibition",
+          "odrl:target": {
+            "@id": "https://example.org/adc-demo/2026-11-26/fixture/dataset"
+          },
+          "odrl:action": {
+            "@id": "odrl:distribute"
+          }
+        }
+      ]
+    }
+  ]
+}

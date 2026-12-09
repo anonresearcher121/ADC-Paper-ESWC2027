@@ -1,0 +1,51 @@
+{
+  "@context": {
+    "adc": "https://example.org/adc/v0.2/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "oa": "http://www.w3.org/ns/oa#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/adc-wp1/fixture/minimal/card/1",
+      "@type": [
+        "adc:AgenticDataCard",
+        "prov:Entity"
+      ],
+      "dct:conformsTo": {
+        "@id": "adc:profile"
+      },
+      "dcat:version": "1",
+      "dct:created": {
+        "@value": "2026-11-26T14:39:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp1/fixture/author"
+      },
+      "adc:dataset": {
+        "@id": "https://example.org/adc-wp1/fixture/minimal/dataset/1"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/minimal/dataset/1",
+      "@type": [
+        "dcat:Dataset",
+        "prov:Entity"
+      ],
+      "dct:title": "Illustrative dataset",
+      "dct:description": "Minimal conformant ADC fixture; no licence, structure, measurements or evidence supplied."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+@prefix adc: <https://example.org/adc/v0.2/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+adc:AgenticDataCard a rdfs:Class ; rdfs:subClassOf prov:Entity ; rdfs:label "Agentic Data Card"@en ; rdfs:comment "Versioned metadata artefact describing one dataset."@en .
+adc:dataset a rdf:Property ; rdfs:domain adc:AgenticDataCard ; rdfs:range dcat:Dataset ; rdfs:comment "The dataset described by the card."@en .
+adc:assessment a rdf:Property ; rdfs:domain adc:AgenticDataCard ; rdfs:range oa:Annotation ; rdfs:comment "Attributed assessment included in the card."@en .
+adc:credential a rdf:Property ; rdfs:domain adc:AgenticDataCard ; rdfs:comment "Identifier of an associated independently secured verifiable credential."@en .
+adc:profile a dct:Standard ; dct:title "ADC v0.2 experimental application profile"@en ; dct:description "Frozen WP1 research specification; example.org identifiers are not registered production namespaces."@en .

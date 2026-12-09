@@ -1,0 +1,78 @@
+{
+  "scenario": "Illustrative Fig. 3; exactly one negotiation round",
+  "required_source": "https://example.org/adc-wp2/2026-11-26/text/source/toy",
+  "transcript": [
+    {
+      "sender": "receiver",
+      "receiver": "supplier",
+      "message": "Request dataset with direct source provenance for toy RecordSet and verified distribution checksums"
+    },
+    {
+      "sender": "supplier",
+      "receiver": "receiver",
+      "message": "Offer dataset/access reference and initial ADC",
+      "card": "https://example.org/adc-exchange-demo/card/1"
+    },
+    {
+      "sender": "receiver",
+      "receiver": "supplier",
+      "message": "Negotiate: request direct source relationship for toy RecordSet",
+      "evaluation": {
+        "decision": "Negotiate",
+        "conformance": "PASS",
+        "credentials": [
+          "Verified",
+          "Verified",
+          "Verified"
+        ],
+        "direct_subset_source": []
+      }
+    },
+    {
+      "sender": "supplier",
+      "receiver": "receiver",
+      "message": "Supply revised ADC with source relationship; underlying dataset unchanged",
+      "card": "https://example.org/adc-exchange-demo/card/2",
+      "revision_of": "https://example.org/adc-exchange-demo/card/1"
+    },
+    {
+      "sender": "receiver",
+      "receiver": "supplier",
+      "message": "Accept after re-evaluation",
+      "evaluation": {
+        "decision": "Accept",
+        "conformance": "PASS",
+        "credentials": [
+          "Verified",
+          "Verified",
+          "Verified"
+        ],
+        "direct_subset_source": [
+          "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+        ]
+      }
+    }
+  ],
+  "initial": {
+    "decision": "Negotiate",
+    "conformance": "PASS",
+    "credentials": [
+      "Verified",
+      "Verified",
+      "Verified"
+    ],
+    "direct_subset_source": []
+  },
+  "final": {
+    "decision": "Accept",
+    "conformance": "PASS",
+    "credentials": [
+      "Verified",
+      "Verified",
+      "Verified"
+    ],
+    "direct_subset_source": [
+      "https://example.org/adc-wp2/2026-11-26/text/source/toy"
+    ]
+  }
+}

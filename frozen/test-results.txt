@@ -1,0 +1,27 @@
+RDFLib 7.5.0 | preliminary shape inspection only
+adc-empty.jsonld 6 triples; RDF round trip PASS; draft-rule inspection FAIL as expected
+adc-minimal.jsonld 11 triples; RDF round trip PASS; draft-rule inspection PASS
+adc-composite-example.jsonld 43 triples; RDF round trip PASS; draft-rule inspection PASS
+iris.adc.jsonld 224 triples; RDF round trip PASS; draft-rule inspection PASS
+Negative fixture PASS: missing core title
+Negative fixture PASS: mismatched Croissant title
+Negative fixture PASS: blank title
+Negative fixture PASS: dangling assessment
+Negative fixture PASS: missing annotation body
+Negative fixture PASS: IRI measurement value
+Negative fixture PASS: wrong metric datatype
+Negative fixture PASS: wrong measurement target
+Negative fixture PASS: literal credential link
+Well-formed false value is not caught by conformance: PASS (expected)
+Preflight negative PASS: no envelope
+Preflight negative PASS: two envelopes
+Preflight negative PASS: remote context
+Preflight negative PASS: redefined prefix
+Preflight negative PASS: relative ID
+Preflight negative PASS: unknown predicate
+Preflight negative PASS: named graph
+Composite record-set source links: PASS (metadata-only fixture)
+Iris checksum: PASS
+Iris field extraction names and three shared-metric values: PASS
+Existing local VC signature, issuer, target, digest and tamper rejection: PASS (not full VC conformance)
+Actual SHACL engine, native Croissant loader, complete ODRL/VC conformance: NOT RUN; WP2.

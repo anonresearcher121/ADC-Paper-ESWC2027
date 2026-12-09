@@ -1,0 +1,665 @@
+{
+  "@context": {
+    "adc": "https://example.org/adc/v0.2/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "oa": "http://www.w3.org/ns/oa#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/iris/card/1",
+      "@type": "adc:AgenticDataCard",
+      "dct:conformsTo": {
+        "@id": "adc:profile"
+      },
+      "dcat:version": "3",
+      "dct:created": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-release/2026-12-09/metadata-agent"
+      },
+      "adc:dataset": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/dataset"
+      },
+      "adc:assessment": [
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/purpose"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/variant"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/quality"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/limitations"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/card/wp1"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-release/2026-12-09/iris/metadata-revision"
+      },
+      "adc:credential": [
+        {
+          "@id": "https://example.org/adc-release/2026-12-09/iris/credential/1"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/dataset",
+      "@type": [
+        "dcat:Dataset",
+        "sc:Dataset",
+        "prov:Entity"
+      ],
+      "dct:title": "Iris Species — scikit-learn CSV derivative",
+      "sc:name": "Iris Species — scikit-learn CSV derivative",
+      "dct:description": "Local CSV export of the corrected scikit-learn Iris data: four flower measurements in centimetres and one species label. Not the exact Kaggle Iris.csv distribution.",
+      "sc:description": "Local CSV export of the corrected scikit-learn Iris data: four flower measurements in centimetres and one species label. Not the exact Kaggle Iris.csv distribution.",
+      "dct:identifier": "iris-sklearn-1.8.0-csv-export",
+      "dct:creator": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/exporter"
+      },
+      "sc:creator": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/exporter"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sc:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:issued": {
+        "@value": "2026-11-26",
+        "@type": "xsd:date"
+      },
+      "sc:datePublished": {
+        "@value": "2026-11-26",
+        "@type": "xsd:date"
+      },
+      "dcat:version": "1",
+      "sc:version": "1",
+      "sc:url": {
+        "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+      },
+      "dcat:landingPage": {
+        "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+      },
+      "dct:source": [
+        {
+          "@id": "https://archive.ics.uci.edu/dataset/53/iris"
+        },
+        {
+          "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+        }
+      ],
+      "dcat:keyword": [
+        "iris",
+        "classification",
+        "botany"
+      ],
+      "dcat:distribution": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+      },
+      "sc:distribution": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+      },
+      "cr:recordSet": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/records"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/sklearn-source"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/export"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/metadata-agent",
+      "@type": "prov:SoftwareAgent",
+      "sc:name": "ADC demonstration metadata generator (not an independent reviewer)"
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/exporter",
+      "@type": "sc:Organization",
+      "sc:name": "ADC demonstration project (local CSV export only)"
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/sklearn-source",
+      "@type": [
+        "prov:Entity",
+        "sc:Dataset"
+      ],
+      "dct:title": "scikit-learn bundled Iris data 1.8.0",
+      "dct:source": {
+        "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://archive.ics.uci.edu/dataset/53/iris"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/export",
+      "@type": "prov:Activity",
+      "prov:used": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/sklearn-source"
+      },
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-demo/2026-11-26/metadata-agent"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-11-26T12:39:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution",
+      "@type": [
+        "dcat:Distribution",
+        "prov:Entity"
+      ],
+      "dcat:downloadURL": {
+        "@id": "https://example.org/adc-demo/bundle/iris.csv"
+      },
+      "dct:format": "text/csv",
+      "dcat:byteSize": 3870,
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "spdx:checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": {
+          "@value": "b6b8efc86732bc48c9fbddba53e2c191fd4f263c0ee98e2b1b7d3543e8d2121d",
+          "@type": "xsd:hexBinary"
+        }
+      },
+      "dqv:hasQualityMeasurement": [
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/completeness"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/unique-rows"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/label-coverage"
+        }
+      ],
+      "odrl:hasPolicy": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/policy"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/export"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/file",
+      "@type": "cr:FileObject",
+      "sc:name": "iris.csv",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-demo/bundle/iris.csv"
+      },
+      "sc:encodingFormat": "text/csv",
+      "sc:contentSize": "3870 B",
+      "sc:sha256": "b6b8efc86732bc48c9fbddba53e2c191fd4f263c0ee98e2b1b7d3543e8d2121d"
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/records",
+      "@type": "cr:RecordSet",
+      "sc:name": "flowers",
+      "sc:description": "One labelled flower observation per CSV row.",
+      "cr:field": [
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/sepal_length_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/sepal_width_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/petal_length_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/petal_width_cm"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/field/species"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/field/sepal_length_cm",
+      "@type": "cr:Field",
+      "sc:name": "sepal_length_cm",
+      "cr:dataType": {
+        "@id": "sc:Float"
+      },
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+        },
+        "cr:extract": {
+          "cr:column": "sepal_length_cm"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/field/sepal_width_cm",
+      "@type": "cr:Field",
+      "sc:name": "sepal_width_cm",
+      "cr:dataType": {
+        "@id": "sc:Float"
+      },
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+        },
+        "cr:extract": {
+          "cr:column": "sepal_width_cm"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/field/petal_length_cm",
+      "@type": "cr:Field",
+      "sc:name": "petal_length_cm",
+      "cr:dataType": {
+        "@id": "sc:Float"
+      },
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+        },
+        "cr:extract": {
+          "cr:column": "petal_length_cm"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/field/petal_width_cm",
+      "@type": "cr:Field",
+      "sc:name": "petal_width_cm",
+      "cr:dataType": {
+        "@id": "sc:Float"
+      },
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+        },
+        "cr:extract": {
+          "cr:column": "petal_width_cm"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/field/species",
+      "@type": "cr:Field",
+      "sc:name": "species",
+      "cr:dataType": [
+        {
+          "@id": "sc:Text"
+        },
+        {
+          "@id": "cr:Label"
+        }
+      ],
+      "cr:source": {
+        "cr:fileObject": {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/file"
+        },
+        "cr:extract": {
+          "cr:column": "species"
+        }
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/purpose",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "Suitable for introductory supervised three-class classification; small size limits generalisation claims.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-demo/2026-11-26/metadata-agent"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T12:39:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://archive.ics.uci.edu/dataset/53/iris"
+        },
+        {
+          "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/variant",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "This is a local export of the corrected scikit-learn copy, not a Kaggle download. Do not assume identical rows, names or checksum.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-demo/2026-11-26/metadata-agent"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T12:39:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+        },
+        {
+          "@id": "https://www.kaggle.com/datasets/uciml/iris"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/quality",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "All five columns are populated. The distinct-row measurement includes the label; identical measurements do not prove a duplicate specimen.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-demo/2026-11-26/metadata-agent"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T12:39:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/completeness"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/unique-rows"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/label-coverage"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/assessment/limitations",
+      "@type": [
+        "oa:Annotation",
+        "prov:Entity"
+      ],
+      "oa:hasTarget": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/dataset"
+      },
+      "oa:hasBody": {
+        "@type": "oa:TextualBody",
+        "rdf:value": "Four measurements and three species do not represent arbitrary botanical classification. No independent measurement or label-accuracy audit is available.",
+        "dct:format": "text/plain"
+      },
+      "oa:motivatedBy": {
+        "@id": "oa:assessing"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-demo/2026-11-26/metadata-agent"
+      },
+      "dct:created": {
+        "@value": "2026-11-26T12:39:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://archive.ics.uci.edu/dataset/53/iris"
+        },
+        {
+          "@id": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/completeness",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc/metrics/v1/cell-completeness"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/unique-rows",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc/metrics/v1/distinct-row-proportion"
+      },
+      "dqv:value": {
+        "@value": "0.993333",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/measurement/label-coverage",
+      "@type": [
+        "dqv:QualityMeasurement",
+        "prov:Entity"
+      ],
+      "dqv:computedOn": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+      },
+      "dqv:isMeasurementOf": {
+        "@id": "https://example.org/adc/metrics/v1/label-coverage"
+      },
+      "dqv:value": {
+        "@value": "1.000000",
+        "@type": "xsd:decimal"
+      },
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/profile"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/profile",
+      "@type": "prov:Activity",
+      "prov:used": {
+        "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+      },
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-demo/2026-11-26/metadata-agent"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-11-26T12:39:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-demo/2026-11-26/iris/policy",
+      "@type": "odrl:Set",
+      "dct:source": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:description": "Partial machine-readable translation of upstream CC BY 4.0; full legal terms prevail. Not an independent grant.",
+      "odrl:permission": [
+        {
+          "@type": "odrl:Permission",
+          "odrl:target": {
+            "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+          },
+          "odrl:action": {
+            "@id": "odrl:distribute"
+          },
+          "odrl:duty": [
+            {
+              "@type": "odrl:Duty",
+              "odrl:action": {
+                "@id": "odrl:attribute"
+              },
+              "odrl:target": {
+                "@id": "https://example.org/adc-demo/2026-11-26/iris/distribution"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/completeness",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Completeness"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness",
+      "@type": "dqv:Dimension",
+      "skos:prefLabel": "Uniqueness"
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/cell-completeness",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/completeness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Nonmissing cells divided by all cells in the specified rectangular table, including all declared columns; empty strings are missing in this reference CSV implementation.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/label-coverage",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/completeness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Rows with a populated value in the single specified classification label field divided by all rows; not label accuracy.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc/metrics/v1/distinct-row-proportion",
+      "@type": "dqv:Metric",
+      "dqv:inDimension": {
+        "@id": "https://example.org/adc/metrics/v1/dimension/uniqueness"
+      },
+      "dqv:expectedDataType": {
+        "@id": "xsd:decimal"
+      },
+      "skos:definition": "Number of distinct row tuples (all declared columns, including label; missing values normalised consistently) divided by total row count; not evidence of duplicate entities.",
+      "dct:description": "Dimensionless ratio in [0,1]. Undefined for zero denominator; omit result."
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/metadata-agent",
+      "@type": "prov:SoftwareAgent",
+      "rdfs:label": "ADC demonstration metadata generator"
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/iris/metadata-revision",
+      "@type": "prov:Activity",
+      "prov:used": [
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/card/wp1"
+        },
+        {
+          "@id": "https://example.org/adc-demo/2026-11-26/iris/dataset"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-release/2026-12-09/metadata-agent"
+      },
+      "prov:endedAtTime": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/issuer",
+      "@type": "prov:Agent",
+      "rdfs:label": "Local demonstration checksum issuer"
+    },
+    {
+      "@id": "https://example.org/adc-release/2026-12-09/iris/credential/1",
+      "@type": [
+        "dcat:Resource",
+        "prov:Entity"
+      ],
+      "dct:format": "application/vc+jwt",
+      "sc:contentUrl": {
+        "@id": "https://example.org/adc-release/2026-12-09/iris/credential/1.vc.jwt"
+      },
+      "dct:description": "Local demo issuer SHA-256 checksum credential for exact distribution bytes; not an endorsement.",
+      "dct:creator": {
+        "@id": "https://example.org/adc-release/2026-12-09/issuer"
+      },
+      "dct:created": {
+        "@value": "2026-12-09T13:00:00Z",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

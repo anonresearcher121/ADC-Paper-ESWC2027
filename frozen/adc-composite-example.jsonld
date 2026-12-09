@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "adc": "https://example.org/adc/v0.2/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "http://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "oa": "http://www.w3.org/ns/oa#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dqv": "http://www.w3.org/ns/dqv#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/card/1",
+      "@type": [
+        "adc:AgenticDataCard",
+        "prov:Entity"
+      ],
+      "dct:conformsTo": {
+        "@id": "adc:profile"
+      },
+      "dcat:version": "1",
+      "dct:created": {
+        "@value": "2026-11-26T14:39:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "dct:creator": {
+        "@id": "https://example.org/adc-wp1/fixture/author"
+      },
+      "adc:dataset": {
+        "@id": "https://example.org/adc-wp1/fixture/composite/dataset/1"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/dataset/1",
+      "@type": [
+        "dcat:Dataset",
+        "prov:Entity",
+        "sc:Dataset"
+      ],
+      "dct:title": "Illustrative composite corpus",
+      "dct:description": "Synthetic two-source metadata-only example.",
+      "sc:name": "Illustrative composite corpus",
+      "sc:description": "Synthetic two-source metadata-only example.",
+      "cr:recordSet": [
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/records/a"
+        },
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/records/b"
+        }
+      ],
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/source/a"
+        },
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/source/b"
+        }
+      ],
+      "prov:wasGeneratedBy": {
+        "@id": "https://example.org/adc-wp1/fixture/composite/activity/merge"
+      },
+      "sc:distribution": [
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/file"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/file",
+      "@type": [
+        "cr:FileObject",
+        "prov:Entity"
+      ],
+      "sc:name": "combined.jsonl",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/source/a"
+        },
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/source/b"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/source/a",
+      "@type": "prov:Entity",
+      "dct:title": "Hypothetical source 1"
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/records/a",
+      "@type": [
+        "cr:RecordSet",
+        "prov:Entity"
+      ],
+      "sc:name": "subset_1",
+      "dct:description": "Illustrative logical subset; actual row-selection/extraction not provided.",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp1/fixture/composite/source/a"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/source/b",
+      "@type": "prov:Entity",
+      "dct:title": "Hypothetical source 2"
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/records/b",
+      "@type": [
+        "cr:RecordSet",
+        "prov:Entity"
+      ],
+      "sc:name": "subset_2",
+      "dct:description": "Illustrative logical subset; actual row-selection/extraction not provided.",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/adc-wp1/fixture/composite/source/b"
+      }
+    },
+    {
+      "@id": "https://example.org/adc-wp1/fixture/composite/activity/merge",
+      "@type": "prov:Activity",
+      "prov:used": [
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/source/a"
+        },
+        {
+          "@id": "https://example.org/adc-wp1/fixture/composite/source/b"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "https://example.org/adc-wp1/fixture/author"
+      }
+    }
+  ]
+}

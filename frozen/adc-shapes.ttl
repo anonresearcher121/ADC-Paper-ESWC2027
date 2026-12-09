@@ -1,0 +1,78 @@
+@prefix adc: <https://example.org/adc/v0.2/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix sc: <http://schema.org/> .
+@prefix cr: <http://mlcommons.org/croissant/> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix dqv: <http://www.w3.org/ns/dqv#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# ADC application profile, SHACL Core (2017). Open shapes; no imported entailment.
+# One envelope is enforced in document preflight, not via targetClass alone.
+adc:CardShape a sh:NodeShape ; sh:targetClass adc:AgenticDataCard ; sh:nodeKind sh:IRI ;
+  sh:property [ sh:path dct:conformsTo ; sh:hasValue adc:profile ] ;
+  sh:property [ sh:path dcat:version ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "\\S" ] ;
+  sh:property [ sh:path dct:created ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ; sh:pattern "(Z|[+-][0-9]{2}:[0-9]{2})$" ] ;
+  sh:property [ sh:path dct:creator ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path adc:dataset ; sh:minCount 1 ; sh:maxCount 1 ; sh:node adc:DatasetShape ] ;
+  sh:property [ sh:path adc:assessment ; sh:node adc:AssessmentShape ] ;
+  sh:property [ sh:path adc:credential ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path prov:wasRevisionOf ; sh:nodeKind sh:IRI ] .
+
+adc:TextShape a sh:NodeShape ; sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ; sh:pattern "\\S" .
+adc:DatasetShape a sh:NodeShape ; sh:nodeKind sh:IRI ; sh:class dcat:Dataset ;
+  sh:property [ sh:path dct:title ; sh:minCount 1 ; sh:node adc:TextShape ] ;
+  sh:property [ sh:path dct:description ; sh:minCount 1 ; sh:node adc:TextShape ] ;
+  sh:property [ sh:path dct:license ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path sc:license ; sh:nodeKind sh:IRI ] ;
+  sh:or ( [ sh:property [ sh:path sc:name ; sh:maxCount 0 ] ] [ sh:property [ sh:path sc:name ; sh:equals dct:title ] ] ) .
+# Additional independent conditions via sh:and. Both sides of licence may be absent.
+adc:DatasetShape sh:and (
+  [ sh:or ( [ sh:property [ sh:path sc:description ; sh:maxCount 0 ] ] [ sh:property [ sh:path sc:description ; sh:equals dct:description ] ] ) ]
+  [ sh:or ( [ sh:property [ sh:path sc:license ; sh:maxCount 0 ] ] [ sh:property [ sh:path dct:license ; sh:maxCount 0 ] ] [ sh:property [ sh:path sc:license ; sh:equals dct:license ] ] ) ]
+  [ sh:or ( [ sh:property [ sh:path sc:version ; sh:maxCount 0 ] ] [ sh:property [ sh:path dcat:version ; sh:maxCount 0 ] ] [ sh:property [ sh:path sc:version ; sh:equals dcat:version ] ] ) ]
+  [ sh:or ( [ sh:and ( [ sh:property [ sh:path sc:distribution ; sh:maxCount 0 ] ] [ sh:property [ sh:path cr:recordSet ; sh:maxCount 0 ] ] ) ] [ sh:class sc:Dataset ] ) ]
+) ;
+  sh:property [ sh:path dcat:distribution ; sh:nodeKind sh:IRI ; sh:class dcat:Distribution ] ;
+  sh:property [ sh:path sc:distribution ; sh:nodeKind sh:IRI ; sh:or ( [ sh:class cr:FileObject ] [ sh:class cr:FileSet ] ) ] ;
+  sh:property [ sh:path cr:recordSet ; sh:nodeKind sh:IRI ; sh:class cr:RecordSet ] .
+
+adc:AssessmentShape a sh:NodeShape ; sh:targetObjectsOf adc:assessment ; sh:nodeKind sh:IRI ; sh:class oa:Annotation ;
+  sh:property [ sh:path oa:hasTarget ; sh:minCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  sh:property [ sh:path oa:hasBody ; sh:minCount 1 ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  sh:property [ sh:path oa:motivatedBy ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path dct:creator ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path dct:created ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ; sh:pattern "(Z|[+-][0-9]{2}:[0-9]{2})$" ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:nodeKind sh:IRI ] .
+adc:TextBodyShape a sh:NodeShape ; sh:targetClass oa:TextualBody ;
+  sh:property [ sh:path rdf:value ; sh:minCount 1 ; sh:maxCount 1 ; sh:node adc:TextShape ] .
+
+adc:MeasurementShape a sh:NodeShape ; sh:targetClass dqv:QualityMeasurement ; sh:targetObjectsOf dqv:hasQualityMeasurement ; sh:nodeKind sh:IRI ; sh:class dqv:QualityMeasurement ;
+  sh:property [ sh:path dqv:computedOn ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path dqv:isMeasurementOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path dqv:value ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:Literal ] .
+adc:MetricShape a sh:NodeShape ; sh:targetClass dqv:Metric ; sh:nodeKind sh:IRI ;
+  sh:property [ sh:path dqv:expectedDataType ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path dqv:inDimension ; sh:nodeKind sh:IRI ] .
+
+# Optional components are checked only where present. Partial native descriptions allowed.
+adc:FileShape a sh:NodeShape ; sh:targetClass cr:FileObject ; sh:nodeKind sh:IRI ;
+  sh:property [ sh:path sc:contentUrl ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path sc:sha256 ; sh:datatype xsd:string ; sh:pattern "^[0-9a-fA-F]{64}$" ] .
+adc:FileSetShape a sh:NodeShape ; sh:targetClass cr:FileSet ; sh:nodeKind sh:IRI .
+adc:RecordShape a sh:NodeShape ; sh:targetClass cr:RecordSet ; sh:nodeKind sh:IRI ;
+  sh:property [ sh:path cr:field ; sh:nodeKind sh:IRI ; sh:class cr:Field ] .
+adc:FieldShape a sh:NodeShape ; sh:targetClass cr:Field ; sh:nodeKind sh:IRI ;
+  sh:property [ sh:path cr:dataType ; sh:nodeKind sh:BlankNodeOrIRI ] .
+adc:PolicyLinkShape a sh:NodeShape ; sh:targetSubjectsOf odrl:hasPolicy ;
+  sh:property [ sh:path odrl:hasPolicy ; sh:nodeKind sh:IRI ] .
+adc:RuleLinkShape a sh:NodeShape ; sh:targetSubjectsOf odrl:permission, odrl:prohibition, odrl:duty, odrl:constraint ;
+  sh:property [ sh:path odrl:permission ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  sh:property [ sh:path odrl:prohibition ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  sh:property [ sh:path odrl:duty ; sh:nodeKind sh:BlankNodeOrIRI ] ;
+  sh:property [ sh:path odrl:constraint ; sh:nodeKind sh:BlankNodeOrIRI ] .

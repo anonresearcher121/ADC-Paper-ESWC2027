@@ -1,0 +1,16 @@
+{
+  "status": "Verified",
+  "detail": "local pinned issuer, checksum only",
+  "public_trust_anchor": {
+    "issuer": "urn:adc:local-demo:issuer:df3d6d8b-6c02-46b3-a718-84ca09730a22",
+    "kid": "urn:adc:local-demo:issuer:df3d6d8b-6c02-46b3-a718-84ca09730a22#key-1",
+    "publicKeyJwk": {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "5LOb9zsiNq-WxylAg3xBd9v1TiFd7JCtykdvweoJpP4"
+    },
+    "scope": "New scratch demonstration key only; not the release trust anchor."
+  },
+  "signed_credential": "eyJhbGciOiJFZERTQSIsInR5cCI6InZjK2p3dCIsImtpZCI6InVybjphZGM6bG9jYWwtZGVtbzppc3N1ZXI6ZGYzZDZkOGItNmMwMi00NmIzLWE3MTgtODRjYTA5NzMwYTIyI2tleS0xIn0.eyJAY29udGV4dCI6WyJodHRwczovL3d3dy53My5vcmcvbnMvY3JlZGVudGlhbHMvdjIiLHsic3BkeCI6Imh0dHA6Ly9zcGR4Lm9yZy9yZGYvdGVybXMjIiwieHNkIjoiaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEjIn1dLCJpZCI6InVybjphZGM6bG9jYWwtZGVtbzpjcmVkZW50aWFsOmRmM2Q2ZDhiLTZjMDItNDZiMy1hNzE4LTg0Y2EwOTczMGEyMiIsInR5cGUiOlsiVmVyaWZpYWJsZUNyZWRlbnRpYWwiXSwiaXNzdWVyIjoidXJuOmFkYzpsb2NhbC1kZW1vOmlzc3VlcjpkZjNkNmQ4Yi02YzAyLTQ2YjMtYTcxOC04NGNhMDk3MzBhMjIiLCJ2YWxpZEZyb20iOiIyMDI2LTEyLTA5VDEzOjAwOjAwWiIsImNyZWRlbnRpYWxTdWJqZWN0Ijp7ImlkIjoiaHR0cHM6Ly9leGFtcGxlLm9yZy9hZGMtZGVtby8yMDI2LTExLTI2L2lyaXMvZGlzdHJpYnV0aW9uIiwic3BkeDpjaGVja3N1bSI6eyJAdHlwZSI6InNwZHg6Q2hlY2tzdW0iLCJzcGR4OmFsZ29yaXRobSI6eyJAaWQiOiJzcGR4OmNoZWNrc3VtQWxnb3JpdGhtX3NoYTI1NiJ9LCJzcGR4OmNoZWNrc3VtVmFsdWUiOnsiQHZhbHVlIjoiYjZiOGVmYzg2NzMyYmM0OGM5ZmJkZGJhNTNlMmMxOTFmZDRmMjYzYzBlZTk4ZTJiMWI3ZDM1NDNlOGQyMTIxZCIsIkB0eXBlIjoieHNkOmhleEJpbmFyeSJ9fX19._OpQHIwgyoHN_W3O-7g3K3KOUxuSjTNytENvzP95Pwp8fZZEa1DgUaPfKOuadv4iuYcWD4iSE3CUlLcy2k6xAg",
+  "private_key_persisted": false
+}
