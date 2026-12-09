@@ -1,0 +1,9 @@
+# Resolve in one transaction; versions compatible with the reported owlrl requirement.
+rdflib==7.6.0
+owlrl==7.6.2
+pyshacl==0.40.2
+mlcroissant==1.1.1
+cryptography==46.0.4
+scikit-learn==1.8.0
+numpy==2.3.5
+Pillow==12.3.0

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+local-keys/
+*private*key*.pem
+*.key
+.pytest_cache/
+.DS_Store
+Thumbs.db

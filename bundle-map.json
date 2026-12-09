@@ -1,0 +1,13 @@
+{
+  "https://example.org/adc-demo/bundle/iris.csv": "frozen/iris.csv",
+  "https://example.org/adc-demo/bundle/iris-checksum.vc.jwt": "frozen/iris-checksum.vc.jwt",
+  "https://example.org/adc-wp2/2026-11-26/bundle/text-toy.csv": "datasets/text-toy.csv",
+  "https://example.org/adc-wp2/2026-11-26/bundle/digits.zip": "datasets/digits.zip",
+  "https://example.org/adc-wp2/2026-11-26/bundle/text-other.csv": "datasets/text-other.csv",
+  "https://example.org/adc-wp2/2026-11-26/bundle/text-corpus.zip": "datasets/text-corpus.zip",
+  "https://example.org/adc-release/2026-12-09/iris/credential/1.vc.jwt": "credentials/iris-1.vc.jwt",
+  "https://example.org/adc-release/2026-12-09/digits/credential/1.vc.jwt": "credentials/digits-1.vc.jwt",
+  "https://example.org/adc-release/2026-12-09/text/credential/1.vc.jwt": "credentials/text-1.vc.jwt",
+  "https://example.org/adc-release/2026-12-09/text/credential/2.vc.jwt": "credentials/text-2.vc.jwt",
+  "https://example.org/adc-release/2026-12-09/text/credential/3.vc.jwt": "credentials/text-3.vc.jwt"
+}

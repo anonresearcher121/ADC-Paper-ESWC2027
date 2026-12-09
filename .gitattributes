@@ -1,0 +1,20 @@
+* text=auto
+# Preserve immutable dataset and independently secured credential bytes across clones.
+*.csv -text
+*.vc.jwt -text
+*.zip binary
+*.png binary
+*.pem -text
+frozen/** -text
+*.jsonld text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+
+# Preserve original frozen files byte for byte.
+frozen/** -text
+datasets/** -text
+examples/** -text
+credentials/** -text
+fixtures/previous/** -text
+bundle-map.json -text

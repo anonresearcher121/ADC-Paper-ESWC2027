@@ -1,0 +1,5 @@
+# Licence and attribution notes
+
+The demonstration datasets are bundled research fixtures. Their attribution and original notices are documented in [datasets/ATTRIBUTION.md](datasets/ATTRIBUTION.md) and [datasets/scikit-learn-COPYING.txt](datasets/scikit-learn-COPYING.txt). The Iris and Digits dataset cards record their upstream CC BY 4.0 references; the text corpus records the upstream scikit-learn package licence and retains its notice. The package licence does not itself resolve rights to all quoted or third-party material in the text descriptions. ODRL expressions are explicitly partial demonstrations and do not confer new rights. Review these sources and redistribution terms before making a repository publicly accessible.
+
+No additional licence is asserted for the original research implementation, specification or metadata. The repository owner should choose an appropriate code/documentation licence if they wish to grant reuse rights, while retaining third-party licence and attribution notices. Do not interpret this note as a blanket licence over all repository contents.
